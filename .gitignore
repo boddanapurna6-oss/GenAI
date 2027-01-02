@@ -1,0 +1,18 @@
+.DS_Store
+
+# Ignore environment files
+.env
+.env.*
+!.env.example
+
+# Ignore Python cache folders
+__pycache__/
+*.pyc
+
+# Ignore virtual environments
+.venv/
+venv/
+env/
+
+# Ignore macOS files
+.DS_Store
